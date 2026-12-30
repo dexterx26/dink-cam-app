@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dink_bg">#0B1120</color>
+    <color name="dink_header">#0F172A</color>
+    <color name="dink_card">#1E293B</color>
+    <color name="dink_amber">#F59E0B</color>
+    <color name="dink_cyan">#38BDF8</color>
+</resources>
